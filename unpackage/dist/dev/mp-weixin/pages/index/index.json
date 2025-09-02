@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "选择座位",
+  "usingComponents": {
+    "van-icon": "../../wxcomponents/vant-weapp/icon/index",
+    "van-tag": "../../wxcomponents/vant-weapp/tag/index",
+    "van-button": "../../wxcomponents/vant-weapp/button/index",
+    "van-submit-bar": "../../wxcomponents/vant-weapp/submit-bar/index"
+  }
+}

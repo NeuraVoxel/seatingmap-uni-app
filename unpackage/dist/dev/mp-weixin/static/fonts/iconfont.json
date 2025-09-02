@@ -1,0 +1,16 @@
+{
+  "id": "5009920",
+  "name": "seat-weapp",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "43784381",
+      "name": "不可选",
+      "font_class": "a-danrenzuoweixuanzuowei",
+      "unicode": "e613",
+      "unicode_decimal": 58899
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+
+.content {
+		display: flex;
+		flex-direction: column;
+		height: 100vh;
+}
+.header {
+		flex-shrink: 0;
+		/* 防止被压缩 */
+		height: 46px;
+}
+.header-time {
+		margin-bottom: 5px;
+		padding: 2px 16px;
+}
+.header-price-legend {
+		padding: 0 16px;
+		display: flex;
+		flex-wrap: nowrap;
+		gap: 5px
+}
+.header-price-wrapper {
+		overflow-x: scroll;
+}
+.main-container {
+		flex: 1;
+		/* 关键：占据剩余所有空间 */
+		overflow: hidden;
+		/* 防止内容溢出 */
+}
+#leafer {
+		width: 100%;
+		height: 100%;
+		position: relative;
+}
+#leafer-tree {
+		position: absolute;
+		width: 100%;
+		height: 100%;
+}
+#leafer-sky {
+		position: absolute;
+		width: 100%;
+		height: 100%;
+}
+.footer {
+		padding-bottom: constant(safe-area-inset-bottom);
+		/*兼容 IOS<11.2*/
+		padding-bottom: env(safe-area-inset-bottom);
+		/*兼容 IOS>11.2*/
+		width: 100%;
+		height: 56px;
+}
+.footer-wrapper {
+		display: flex;
+		align-items: center;
+		align-content: space-between;
+		padding: 0 16px;
+}
+.footer-submit-text {
+		flex: 1;
+}
+.footer-submit-btn {}

@@ -8,8 +8,6 @@
 				// 使用小程序组件
 				"usingComponents": {
 					"van-icon": "/wxcomponents/vant-weapp/icon/index",
-					"van-row": "/wxcomponents/vant-weapp/row/index",
-					"van-col": "/wxcomponents/vant-weapp/col/index",
 					"van-tag": "/wxcomponents/vant-weapp/tag/index",
 					"van-button": "/wxcomponents/vant-weapp/button/index",
 					"van-submit-bar": "/wxcomponents/vant-weapp/submit-bar/index"
