@@ -1,0 +1,34 @@
+{
+  "name": "@leafer/canvas-miniapp",
+  "version": "1.9.4",
+  "description": "@leafer/canvas-miniapp",
+  "author": "Chao (Leafer) Wan",
+  "license": "MIT",
+  "main": "src/index.ts",
+  "types": "types/index.d.ts",
+  "files": [
+    "src",
+    "types",
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leaferjs/leafer.git"
+  },
+  "homepage": "https://github.com/leaferjs/leafer/tree/main/packages/canvas/canvas-miniapp",
+  "bugs": "https://github.com/leaferjs/leafer/issues",
+  "keywords": [
+    "leafer",
+    "leaferjs"
+  ],
+  "dependencies": {
+    "@leafer/canvas": "1.9.4",
+    "@leafer/data": "1.9.4",
+    "@leafer/event": "1.9.4",
+    "@leafer/platform": "1.9.4",
+    "@leafer/debug": "1.9.4"
+  },
+  "devDependencies": {
+    "@leafer/interface": "1.9.4"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "@leafer-ui/miniapp",
+  "version": "1.9.4",
+  "description": "@leafer-ui/miniapp",
+  "author": "Chao (Leafer) Wan",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/miniapp.esm.min.js",
+  "exports": {
+    "import": "./dist/miniapp.esm.min.js",
+    "require": "./dist/miniapp.min.cjs",
+    "types": "./types/index.d.ts"
+  },
+  "types": "types/index.d.ts",
+  "unpkg": "dist/miniapp.esm.min.js",
+  "jsdelivr": "dist/miniapp.esm.min.js",
+  "files": [
+    "src",
+    "types",
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leaferjs/leafer-ui.git"
+  },
+  "homepage": "https://github.com/leaferjs/leafer-ui/tree/main/packages/platform/miniapp",
+  "bugs": "https://github.com/leaferjs/leafer-ui/issues",
+  "keywords": [
+    "leafer miniapp",
+    "leafer-miniapp",
+    "leafer-ui",
+    "leaferjs"
+  ],
+  "dependencies": {
+    "@leafer/core": "1.9.4",
+    "@leafer/canvas-miniapp": "1.9.4",
+    "@leafer/image-miniapp": "1.9.4",
+    "@leafer/partner": "1.9.4",
+    "@leafer/interface": "1.9.4",
+    "@leafer-ui/draw": "1.9.4",
+    "@leafer-ui/core": "1.9.4",
+    "@leafer-ui/interaction-miniapp": "1.9.4",
+    "@leafer-ui/partner": "1.9.4",
+    "@leafer-ui/interface": "1.9.4",
+    "@leafer-in/interface": "1.9.4"
+  }
+}

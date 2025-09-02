@@ -1,0 +1,41 @@
+{
+  "name": "@leafer-in/viewport",
+  "version": "1.9.4",
+  "description": "@leafer-in/viewport",
+  "author": "Chao (Leafer) Wan",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/viewport.esm.min.js",
+  "exports": {
+    "import": "./dist/viewport.esm.min.js",
+    "require": "./dist/viewport.min.cjs",
+    "types": "./types/index.d.ts"
+  },
+  "types": "types/index.d.ts",
+  "unpkg": "dist/viewport.min.js",
+  "jsdelivr": "dist/viewport.min.js",
+  "files": [
+    "src",
+    "types",
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leaferjs/leafer-in.git"
+  },
+  "homepage": "https://github.com/leaferjs/leafer-in/tree/main/packages/viewport",
+  "bugs": "https://github.com/leaferjs/leafer-in/issues",
+  "keywords": [
+    "leafer viewport",
+    "leafer-viewport",
+    "leafer-in",
+    "viewport",
+    "leafer-ui",
+    "leaferjs"
+  ],
+  "peerDependencies": {
+    "@leafer-ui/core": "^1.9.4",
+    "@leafer-ui/interface": "^1.9.4",
+    "@leafer-in/interface": "^1.9.4"
+  }
+}

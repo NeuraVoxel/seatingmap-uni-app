@@ -1,0 +1,49 @@
+{
+  "name": "@leafer/core",
+  "version": "1.9.4",
+  "description": "@leafer/core",
+  "author": "Chao (Leafer) Wan",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/core.esm.min.js",
+  "exports": {
+    "import": "./lib/core.esm.min.js",
+    "require": "./lib/core.min.cjs",
+    "types": "./types/index.d.ts"
+  },
+  "types": "types/index.d.ts",
+  "files": [
+    "src",
+    "types",
+    "lib"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leaferjs/leafer.git"
+  },
+  "homepage": "https://github.com/leaferjs/leafer/tree/main/packages/core",
+  "bugs": "https://github.com/leaferjs/leafer/issues",
+  "keywords": [
+    "leafer core",
+    "leafer",
+    "leaferjs"
+  ],
+  "dependencies": {
+    "@leafer/canvas": "1.9.4",
+    "@leafer/image": "1.9.4",
+    "@leafer/data": "1.9.4",
+    "@leafer/debug": "1.9.4",
+    "@leafer/decorator": "1.9.4",
+    "@leafer/display": "1.9.4",
+    "@leafer/display-module": "1.9.4",
+    "@leafer/event": "1.9.4",
+    "@leafer/file": "1.9.4",
+    "@leafer/helper": "1.9.4",
+    "@leafer/layout": "1.9.4",
+    "@leafer/list": "1.9.4",
+    "@leafer/math": "1.9.4",
+    "@leafer/path": "1.9.4",
+    "@leafer/platform": "1.9.4",
+    "@leafer/task": "1.9.4"
+  }
+}
